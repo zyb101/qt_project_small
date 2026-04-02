@@ -1,0 +1,13 @@
+<RCC>
+    <qresource prefix="/image">
+        <file>true.png</file>
+        <file>time.png</file>
+        <file>section.png</file>
+        <file>number.png</file>
+        <file>name.png</file>
+        <file>cycle2.png</file>
+        <file>cycle1.png</file>
+        <file>no.png</file>
+        <file>false.png</file>
+    </qresource>
+</RCC>

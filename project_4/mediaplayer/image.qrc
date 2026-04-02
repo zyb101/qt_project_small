@@ -1,0 +1,28 @@
+<RCC>
+    <qresource prefix="/image"/>
+    <qresource prefix="/images">
+        <file>CD.png</file>
+        <file>right.png</file>
+        <file>left.png</file>
+        <file>play.png</file>
+        <file>stop.png</file>
+        <file>play_hover.png</file>
+        <file>stop_hover.png</file>
+        <file>sub-page.png</file>
+        <file>mask.png</file>
+        <file>handle.png</file>
+        <file>cd.png</file>
+        <file>btn_volume2.png</file>
+        <file>btn_volume1.png</file>
+        <file>btn_menu2.png</file>
+        <file>btn_menu1.png</file>
+        <file>btn_listcircle2.png</file>
+        <file>btn_listcircle1.png</file>
+        <file>btn_favorite_yes.png</file>
+        <file>btn_favorite_no.png</file>
+        <file>search_hover.png</file>
+        <file>search.png</file>
+        <file>download_hover.png</file>
+        <file>download.png</file>
+    </qresource>
+</RCC>

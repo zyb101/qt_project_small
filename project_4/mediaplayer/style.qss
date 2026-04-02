@@ -1,0 +1,103 @@
+QWidget {
+background-color:lightgray;
+}
+
+QWidget#listMask {
+border-image: url(:/images/mask.png);
+background-color: transparent;
+}
+
+QListWidget#listWidget {
+color:white;
+font-size: 15px;
+border:none;
+}
+
+QListWidget#listWidget:item {
+background: transparent;
+height:60;
+}
+
+QListWidget#listWidget:item:selected {
+color:#5edcf3;
+background: transparent;
+}
+
+QListWidget#listWidget:item:hover {
+background: transparent;
+color:#5edcf3;
+border:none;
+}
+
+QPushButton#btn_favorite {
+border-image:url(:/images/btn_favorite_no.png);
+}
+
+QPushButton#btn_favorite:checked {
+border-image:url(:/images/btn_favorite_yes.png);
+}
+
+QPushButton#btn_menu {
+border-image:url(:/images/btn_menu1.png);
+}
+
+QPushButton#btn_menu:hover {
+border-image:url(:/images/btn_menu2.png);
+}
+
+QPushButton#btn_mode {
+border-image:url(:/images/btn_listcircle1.png);
+}
+
+QPushButton#btn_mode:hover {
+border-image:url(:/images/btn_listcircle2.png);
+}
+
+QPushButton#btn_mode {
+border-image:url(:/images/btn_listcircle1.png);
+}
+
+QPushButton#btn_mode:hover {
+border-image:url(:/images/btn_listcircle2.png);
+}
+
+QPushButton#btn_volume {
+border-image:url(:/images/btn_volume1.png);
+}
+
+QPushButton#btn_volume:hover {
+border-image:url(:/images/btn_volume2.png);
+}
+
+QSlider#durationSlider:handle:horizontal {
+border-image:url(:/images/handle.png);
+}
+
+QSlider#slider:sub-page:horizontal {
+border-image:url(:/images/sub-page.png);
+}
+
+QLineEdit#searchline{
+border-radius:18px;border-style:solid;
+border-width:1px
+}
+
+QPushButton#searchbutton{
+border-image:url(:/images/search.png);
+}
+
+QPushButton#searchbutton:hover{
+border-image:url(:/images/search_hover.png);
+}
+
+QPushButton#downloadbutton{
+border-image:url(:/images/download.png);
+}
+
+QPushButton#downloadbutton:hover{
+border-image:url(:/images/download_hover.png);
+}
+
+
+
+

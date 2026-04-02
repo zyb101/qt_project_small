@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>BaiduMap</class>
+ <widget class="QWidget" name="BaiduMap">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>480</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>BaiduMap</string>
+  </property>
+  <widget class="QPushButton" name="pBtn_ZoomUp">
+   <property name="geometry">
+    <rect>
+     <x>658</x>
+     <y>10</y>
+     <width>111</width>
+     <height>71</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>pBtn_ZoomUp</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pBtn_ZoomDown">
+   <property name="geometry">
+    <rect>
+     <x>640</x>
+     <y>90</y>
+     <width>131</width>
+     <height>71</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>pBtn_ZoomDown</string>
+   </property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

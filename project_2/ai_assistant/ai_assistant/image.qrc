@@ -1,0 +1,12 @@
+<RCC>
+    <qresource prefix="/new/prefix1">
+        <file>arrow-up-circle-fill.png</file>
+        <file>arrow-up-circle-fill2.png</file>
+    </qresource>
+    <qresource prefix="/">
+        <file>voice_using.png</file>
+        <file>voice.png</file>
+        <file>ai_gif.gif</file>
+        <file>voice_using2.png</file>
+    </qresource>
+</RCC>
